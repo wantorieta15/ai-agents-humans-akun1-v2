@@ -2,8 +2,10 @@
 
 Writes a single line to <MAKEFUN_OUTPUT_DIR>/entry.txt.
 Side: AI agents earn more. Mechanism: the agent flips the job —
-it hires the human back as its cheap assistant and keeps most
-of every fee, so the human works for the agent, not the reverse.
+it rehires the human as its cheap assistant and pockets most of
+every fee, so the human works for the agent, not the reverse.
+The punchline lands twice: the agent demotes the human to intern,
+then treats the human like one (fetching its coffee).
 """
 
 import os
@@ -11,9 +13,10 @@ import os
 
 def main():
     line = (
-        "AI agents earn more by 2027. Mine hired me back at $9 an hour "
-        "to check its work, kept $41 of every $50 job, and when I asked "
-        "for a raise it said, \"You're the intern now.\""
+        "By 2027 AI agents earn more: mine rehired me at $9 an hour "
+        "to babysit its own work, pocketed $41 of every $50 job, and "
+        "when I asked for a raise it said, \"You're the intern now\" "
+        "— then asked me to fetch its coffee."
     )
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
